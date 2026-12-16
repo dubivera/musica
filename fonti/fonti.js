@@ -75,36 +75,43 @@ window.FONTI_ISTITUZIONALI = [
 window.FONTI_NOTIZIE = [
 
 {t:'Il blackout mondiale del 17 novembre',
- a:'Social', v:'falsa', d:'15 novembre 2026',
- c:'Il 17 novembre 2026 comincia un blackout mondiale di 72 ore di luce e internet, deciso per fermare un’intelligenza artificiale fuori controllo.',
- w:'Nessun documento ufficiale annuncia un blackout. La voce nasce dalla deformazione di un fatto reale: le linee guida europee sulla preparazione alle emergenze, che consigliano alle famiglie scorte per almeno 72 ore in caso di crisi. Quelle linee guida non parlano di intelligenza artificiale, non indicano nessuna data e non prevedono nessun kit ufficiale da comprare.',
+ a:'Social', v:'falsa', d:'16 dicembre 2026',
+ c:'Il 17 novembre 2026 sarebbe cominciato un blackout mondiale di 72 ore di luce e internet, deciso per fermare un’intelligenza artificiale fuori controllo.',
+ w:'Nessun documento ufficiale annunciava un blackout. La voce è nata dalla deformazione di due fatti reali. Il primo spiega la data: per il 17 novembre gli Stati Uniti avevano fissato una prova nazionale del sistema di allerta su radio e TV, di circa un minuto. Il secondo spiega le 72 ore: le linee guida europee sulla preparazione alle emergenze, che consigliano alle famiglie scorte per almeno 72 ore in caso di crisi. Quelle linee guida non parlano di intelligenza artificiale, non indicano nessuna data e non prevedono nessun kit ufficiale da comprare.',
  f:[
-  {t:'La bufala del blackout del 17 novembre', e:'Il Post', u:'https://www.ilpost.it/2026/11/14/blackout-17-novembre-bufala/', d:'14 novembre 2026'}
+  {t:'La bufala del blackout del 17 novembre', e:'Il Post', u:'https://www.ilpost.it/2026/11/14/blackout-17-novembre-bufala/', d:'14 novembre 2026'},
+  {t:'Guidelines on Population Preparedness (linee guida originali, in inglese)', e:'Commissione europea', u:'https://ec.europa.eu/echo/files/policies/preparedness/guidelines_population_preparedness_en.pdf', d:'30 ottobre 2026'},
+  {t:'L’annuncio della prova di allerta del 17 novembre (in inglese)', e:'FEMA', u:'https://www.fema.gov/press-release/20260916/fema-and-fcc-schedule-2026-nationwide-test-emergency-alert-system-november', d:'16 settembre 2026'}
  ]},
 
 {t:'I video del governatore che consiglia investimenti',
- a:'Intelligenza artificiale', v:'falsa', d:'15 novembre 2026',
+ a:'Intelligenza artificiale', v:'falsa', d:'16 dicembre 2026',
  c:'Alcuni videomessaggi mostrano il governatore della Banca d’Italia Fabio Panetta che promuove piattaforme di investimento.',
- w:'A smentire è la Banca d’Italia stessa, con un avviso pubblicato sul proprio sito: i video imitano immagine e voce del governatore con tecniche di deepfake e i contenuti non corrispondono alla realtà. L’istituto chiede la rimozione dei video e invita a non fornire dati né denaro. Qui la fonte primaria coincide con la persona imitata: è il caso più semplice da controllare e anche il più ignorato.',
+ w:'A smentire è la Banca d’Italia stessa, con un avviso pubblicato sul proprio sito: i video imitano immagine e voce del governatore con tecniche di deepfake e i contenuti non corrispondono alla realtà. L’istituto chiede la rimozione dei video e invita a non fornire dati né denaro. Qui la fonte primaria coincide con la persona imitata: è il caso più semplice da controllare e anche il più ignorato. A fine novembre la Banca ha segnalato un nuovo raggiro: un falso profilo WhatsApp con nome e foto del governatore.',
  f:[
-  {t:'Avviso. Presenza in rete di falsi videomessaggi con tecniche di deepfake', e:'Banca d’Italia', u:'https://www.bancaditalia.it/media/notizia/avviso-presenza-in-rete-di-falsi-videomessaggi-con-tecniche-di-deepfake/', d:'12 novembre 2026'}
+  {t:'Avviso. Presenza in rete di falsi videomessaggi con tecniche di deepfake', e:'Banca d’Italia', u:'https://www.bancaditalia.it/media/notizia/avviso-presenza-in-rete-di-falsi-videomessaggi-con-tecniche-di-deepfake/', d:'12 novembre 2026'},
+  {t:'Il governatore di Bankitalia vi scrive su WhatsApp? È la nuova truffa che sfrutta l’immagine di Fabio Panetta', e:'Open', u:'https://www.open.online/2026/11/25/banca-italia-truffa-whatsapp-falso-profilo-panetta/', d:'25 novembre 2026'}
  ]},
 
 {t:'La tassa da 2 euro sui pacchi',
- a:'Mall', v:'dubbio', d:'15 novembre 2026',
+ a:'Mall', v:'dubbio', d:'16 dicembre 2026',
  c:'La legge di bilancio ha cancellato il contributo italiano di 2 euro sui pacchi da fuori Unione europea sotto i 150 euro.',
- w:'L’abolizione è scritta nell’articolo 30 del disegno di legge di bilancio, ma la manovra non è ancora approvata in via definitiva: finché il Parlamento non vota, non è legge. Va aggiunta una distinzione che nei titoli quasi sempre manca: resta il dazio europeo di 3 euro sui pacchi di modico valore, approvato dal Consiglio dell’Unione europea e applicato dal 1° luglio 2026. Cancellare il contributo italiano non azzera il costo in più.',
+ w:'L’abolizione è nell’articolo 30 della manovra, che non è ancora legge: la Camera ne discute dal 18 dicembre, il Senato dovrebbe chiudere il 29. Il contributo italiano non è mai stato applicato. Si pagano invece due costi europei: 3 euro per articolo dal 1° luglio, fino a 150 euro di valore, e altri 2 euro per articolo dal 1° novembre, senza limite di valore.',
  f:[
   {t:'Abolita tassa di due euro su piccoli pacchi extra Ue. Quanto ci perde lo Stato', e:'Il Fatto Quotidiano', u:'https://www.ilfattoquotidiano.it/2026/11/02/tassa-pacchi-extra-ue-abolita-manovra-notizie/8557636/', d:'2 novembre 2026'},
-  {t:'Via libera dell’Ue ai dazi sui piccoli pacchi, tassa di 3 euro da luglio 2026', e:'Sky TG24', u:'https://tg24.sky.it/economia/2026/02/11/tassa-3-euro-pacchi', d:'11 febbraio 2026'}
+  {t:'Via libera dell’Ue ai dazi sui piccoli pacchi, tassa di 3 euro da luglio 2026', e:'Sky TG24', u:'https://tg24.sky.it/economia/2026/02/11/tassa-3-euro-pacchi', d:'11 febbraio 2026'},
+  {t:'Temu e Shein: dal 1° novembre altri 2 euro sui pacchi extra-Ue', e:'Altroconsumo', u:'https://www.altroconsumo.it/soldi/imposte-e-tasse/news/tassa-pacchi', d:'novembre 2026'},
+  {t:'Calendario Legge di Bilancio 2027', e:'PMI.it', u:'https://www.pmi.it/impresa/normativa/281376/legge-di-bilancio-iter-calendario.html', d:'14 dicembre 2026'}
  ]},
 
 {t:'Chi c’è dietro gli attacchi in Europa',
- a:'News', v:'dubbio', d:'15 novembre 2026',
+ a:'News', v:'dubbio', d:'16 dicembre 2026',
  c:'La serie di allarmi bomba sui voli e di manomissioni dei frigoriferi nei supermercati europei è una campagna coordinata diretta dalla Russia.',
- w:'Gli episodi sono documentati, l’attribuzione no. Due gruppi filorussi hanno rivendicato gli attacchi ai frigoriferi, ma diversi esperti dubitano delle rivendicazioni, e nessuna autorità ha collegato apertamente tutti gli episodi a una regia unica. Finché manca l’accertamento, il nome del responsabile è un’ipotesi, non un fatto: è esattamente il punto in cui un dubbio viene spacciato per notizia.',
+ w:'Gli episodi sono documentati, la regia unica no. Per i frigoriferi francesi di ottobre Parigi ha indicato i Pasdaran iraniani, e il 14 dicembre sono arrivate le sanzioni europee. Teheran nega. L’ondata del 2 novembre porta invece la firma di due gruppi filorussi, mai confermata da verifiche indipendenti. Per gli allarmi sui voli, al 18 novembre mancava un responsabile.',
  f:[
-  {t:'Una settimana di attacchi hacker e allarmi bomba in Italia e in Europa, in ordine', e:'Il Post', u:'https://www.ilpost.it/2026/11/09/attacchi-hacker-allarmi-bomba-italia-europa-in-ordine/', d:'9 novembre 2026'}
+  {t:'Una settimana di attacchi hacker e allarmi bomba in Italia e in Europa, in ordine', e:'Il Post', u:'https://www.ilpost.it/2026/11/09/attacchi-hacker-allarmi-bomba-italia-europa-in-ordine/', d:'9 novembre 2026'},
+  {t:'Dai falsi allarmi bomba agli attacchi informatici, siamo davvero al centro di una guerra ibrida?', e:'Facta', u:'https://www.facta.news/articoli/allarmi-bomba-attacchi-informatici-guerra-ibrida', d:'18 novembre 2026'},
+  {t:'EU Adopts Sanctions Against Iran Over French Supermarket Cyber Attack (in inglese)', e:'Reuters, su U.S. News', u:'https://www.usnews.com/news/world/articles/2026-12-14/eu-adopts-sanctions-against-iran-over-french-supermarket-cyber-attack', d:'14 dicembre 2026'}
  ]}
 
 ];
