@@ -1,0 +1,30 @@
+name: Archivio fonti
+on:
+  push:
+    branches: [main]
+    paths: ['archivio/*.csv', 'archivio/controlla.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency: archivio
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Controlla le tabelle e prepara i file del sito
+        run: python3 archivio/controlla.py
+      - name: Pubblica
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add archivio/archivio.js fonti/prompt.js
+          if git diff --cached --quiet; then echo "Niente di nuovo"; exit 0; fi
+          git config user.name "Archivio Dubivera"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Archivio aggiornato dalle tabelle"
+          git push
+          gh api -X POST "repos/${{ github.repository }}/pages/builds"
