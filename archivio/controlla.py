@@ -9,7 +9,7 @@ from pathlib import Path
 QUI = Path(__file__).resolve().parent
 TABELLE = {
     'fonti': ['id', 'autore', 'titolo', 'editore', 'data', 'tipo', 'lingua', 'argomento', 'link', 'altri_link', 'nota', 'dove', 'stato'],
-    'notizie': ['id', 'numero', 'titolo', 'tema', 'verdetto', 'data', 'affermazione', 'verifica'],
+    'notizie': ['id', 'numero', 'titolo', 'tema', 'verdetto', 'data', 'affermazione', 'verifica', 'pagina'],
     'enti': ['nome', 'link', 'a_cosa_serve'],
     'libri': ['id', 'titolo', 'autore', 'descrizione', 'pagina', 'copertina', 'stato'],
     'pubblicazioni': ['id', 'dove', 'titolo', 'data', 'link'],
@@ -61,7 +61,7 @@ def leggi(tab):
 
 T = {t: leggi(t) for t in TABELLE}
 
-for tab, campo in (('fonti', 'link'), ('enti', 'link'), ('libri', 'pagina'), ('libri', 'copertina'), ('pubblicazioni', 'link')):
+for tab, campo in (('fonti', 'link'), ('enti', 'link'), ('libri', 'pagina'), ('libri', 'copertina'), ('notizie', 'pagina'), ('pubblicazioni', 'link')):
     for o in T[tab]:
         if o[campo] and not link_ok(o[campo]):
             errore(tab, o['_n'], f'"{campo}" non è un indirizzo valido: {o[campo]}')
@@ -144,7 +144,7 @@ def js(x):
 
 
 AVVISO = '// File preparato da archivio/controlla.py: non modificarlo a mano, cambia le tabelle in archivio/.\n'
-notizie = sorted(pulito('notizie'), key=lambda o: -int(o['numero']))
+notizie = sorted(pulito('notizie'), key=lambda o: int(o['numero']))
 tutto = {'libri': pulito('libri'), 'pubblicazioni': pulito('pubblicazioni'), 'notizie': notizie, 'enti': pulito('enti'), 'fonti': fonti}
 (QUI / 'archivio.js').write_text(AVVISO + 'window.DUBIVERA=' + js(tutto) + ';\n', encoding='utf-8')
 

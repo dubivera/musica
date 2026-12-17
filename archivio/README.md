@@ -5,7 +5,7 @@ Un solo archivio per sito, libri e Instagram. **Si cambia una riga qui e il sito
 | Tabella | Che cosa contiene |
 |---|---|
 | `fonti.csv` | tutte le fonti, una per riga |
-| `notizie.csv` | le notizie verificate del sito |
+| `notizie.csv` | le notizie verificate del sito (`pagina` = dove si legge, se c'è) |
 | `libri.csv` | i libri, con copertina e pagina |
 | `pubblicazioni.csv` | articoli del sito e post di Instagram |
 | `enti.csv` | i siti istituzionali |
